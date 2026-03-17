@@ -35,13 +35,13 @@ def build_tree():
     
     Estrutura da árvore:
                      Vive na água?
-                     /           \
+                     /           \\
                   Sim             Não
-                  /                \
+                  /                \\
           É mamífero?           Tem asas?
-          /        \             /      \
+          /        \\             /      \\
        Sim        Não        Sim       Não
-       /            \         /          \
+       /            \\         /          \\
     Golfinho     Tubarão   Águia     Cachorro
     
     Returns:
